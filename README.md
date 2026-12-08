@@ -91,4 +91,4 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
 
-Copyright (C) 2026 KM6SLF
+Copyright (C) 2026 Bill Kreutinger
