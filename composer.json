@@ -1,0 +1,12 @@
+{
+    "name": "km6slf/replied_notice",
+    "type": "roundcube-plugin",
+    "description": "Shows \"You replied to this message on <date> - Open reply\" (and \"You forwarded this message\") at the top of opened messages.",
+    "keywords": ["roundcube", "plugin", "replied", "answered", "forwarded"],
+    "license": "GPL-3.0-or-later",
+    "homepage": "https://github.com/km6slf/replied_notice",
+    "require": {
+        "php": ">=7.3",
+        "roundcube/plugin-installer": ">=0.1.3"
+    }
+}
